@@ -1,3 +1,3 @@
 1. What will our presence indicator look like? We have RGB LEDs and a handful of white, red, yellow LEDs. Need to think about the design.<br>
 2. We have 37 sensors in a box that we haven't used yet. Hook a few up, see what you can do with them and demo for the team.<br>
-3. Capture lessons learned.<br>
+3. Is there free sprint board tool we can use? Something like JIRA, but free.<br>
