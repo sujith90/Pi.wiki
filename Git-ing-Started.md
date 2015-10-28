@@ -7,6 +7,8 @@
     `#Enter Username/Password`<br>
     `#Boom`<br>
     `#Checked in! If you gave your git account name to Sujith.`<br>
+
+If you want to modify existing code, don't do the git add part. Just git commit. <br><br>
 http://www.raspberry-projects.com/pi/pi-operating-systems/raspbian/io-pins-raspbian/i2c-pins<br>
 <br>
 http://www.raspberry-projects.com/pi/programming-in-python/i2c-programming-in-python/using-the-i2c-interface-2<br>
