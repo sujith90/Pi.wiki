@@ -3,3 +3,6 @@ Provide purchase links to the hardware.<br>
 No physical connection to a company machine><br>
 
 Add your name and any links and ideas below.
+
+http://store.cutedigi.com/id/
+
