@@ -2,9 +2,14 @@ https://learn.adafruit.com/using-an-ir-remote-with-a-raspberry-pi-media-center/c
 >     sudo modprobe lirc_rpi    
 >     sudo kill $(pidof lircd)
 >     mode2 -d /dev/lirc0
->     #If mode2 isn't present: sudo apt-get install lirc
->     #### Record buttons using this command
+
+If mode2 isn't present: 
+>    sudo apt-get install lirc
+
+Record buttons using this command
 >     irrecord -d /dev/lirc0 <config_file_name>.conf
->     #Before you do this, you will want to identify your button names if you are using a remote.
+
+Before you do this, you will want to identify your button names if you are using a remote.
 >     irrecord --list-namespace|grep -i <partial name of desired button>
->     #This should generate a config file that you can use to talk to receive commands from your remote or send commands from your pi to a device.
+
+This should generate a config file that you can use to talk to receive commands from your remote or send commands from your pi to a device.
