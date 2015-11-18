@@ -11,6 +11,7 @@ http://www.linksprite.com/wiki/index.php5?title=Cottonwood:_UHF_Long_distance_RF
 
 http://www.amazon.com/5dBi-PCB-RFID-902-928M-Antenna/dp/B00I6OBJUM
 
+http://www.codeproject.com/Articles/60579/A-USB-Library-to-Detect-USB-Devices
 
 
 
