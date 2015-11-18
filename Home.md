@@ -1,3 +1,6 @@
 Welcome to the Pi wiki!
 
-This is so exciting!
+How to fix your GB keyboard. <br>
+Open /etc/default/keyboard
+
+Change from GB to US and boom!
