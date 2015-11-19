@@ -36,3 +36,7 @@ DRIVER="default"
 DEVICE="/dev/lirc0"
 
 MODULES="lirc_rpi"
+
+
+Look at the latter half of this video:
+https://www.youtube.com/watch?v=vOTL_zXQ7Z4
