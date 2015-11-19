@@ -13,3 +13,6 @@ Before you do this, you will want to identify your button names if you are using
 >     irrecord --list-namespace|grep -i <partial name of desired button>
 
 This should generate a config file that you can use to talk to receive commands from your remote or send commands from your pi to a device.
+
+Put the config file here:
+ /etc/lirc/lircd.conf
