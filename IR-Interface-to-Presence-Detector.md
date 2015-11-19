@@ -39,3 +39,7 @@ infrared emission sensor module ky-005 circuit
 
 Look at the latter half of this video:
 https://www.youtube.com/watch?v=vOTL_zXQ7Z4
+
+
+This is really close to what we want. It is just wired for the wrong IR emitter. <br>
+http://mvartan.com/2014/11/25/controlling-your-tv-or-any-ir-device-with-raspberry-pi/
