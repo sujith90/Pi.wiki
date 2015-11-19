@@ -16,3 +16,19 @@ This should generate a config file that you can use to talk to receive commands 
 
 Put the config file here:
  /etc/lirc/lircd.conf
+
+
+Edit this file> the part below is the most significant:
+/etc/lirc/hardware.conf
+
+
+
+# Run "lircd --driver=help" for a list of supported drivers.
+
+DRIVER="default"
+
+# usually /dev/lirc0 is the correct setting for systems using udev
+
+DEVICE="/dev/lirc0"
+
+MODULES="lirc_rpi"
