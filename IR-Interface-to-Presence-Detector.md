@@ -25,6 +25,7 @@ Put the config file here:
 Edit this file> the part below is the most significant:
 /etc/lirc/hardware.conf
 
+LIRCD_ARGS="--uinput"
 
 
 # Run "lircd --driver=help" for a list of supported drivers.
