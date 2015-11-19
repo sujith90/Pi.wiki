@@ -28,15 +28,13 @@ Edit this file> the part below is the most significant:
 LIRCD_ARGS="--uinput"
 
 
-# Run "lircd --driver=help" for a list of supported drivers.
+>    # Run "lircd --driver=help" for a list of supported drivers.
+>    DRIVER="default"
+>    # usually /dev/lirc0 is the correct setting for systems using udev
+>    DEVICE="/dev/lirc0"
+>    MODULES="lirc_rpi"
 
-DRIVER="default"
-
-# usually /dev/lirc0 is the correct setting for systems using udev
-
-DEVICE="/dev/lirc0"
-
-MODULES="lirc_rpi"
+infrared emission sensor module ky-005 circuit
 
 
 Look at the latter half of this video:
