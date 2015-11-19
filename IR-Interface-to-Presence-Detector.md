@@ -14,6 +14,10 @@ Before you do this, you will want to identify your button names if you are using
 
 This should generate a config file that you can use to talk to receive commands from your remote or send commands from your pi to a device.
 
+After this, you should be able to start the service:
+sudo service lirc start
+
+
 Put the config file here:
  /etc/lirc/lircd.conf
 
