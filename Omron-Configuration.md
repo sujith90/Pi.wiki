@@ -12,5 +12,5 @@ https://github.com/avninja/omrond6t<br>
 crcmod installation instructions:<br>
 https://pypi.python.org/pypi/crcmod/1.7<br>
 
-
+Apt-get install python-dev
 
