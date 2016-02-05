@@ -1,4 +1,4 @@
-Wifi Username: v11103809 Good through 2/5
+Wifi Username: vraspberry1/vraspberry2 Good through 2/25
 
 Welcome to the Pi wiki!
 
