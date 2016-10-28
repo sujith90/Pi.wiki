@@ -8,9 +8,9 @@
     `#Boom`<br>
     `#Checked in! If you gave your git account name to Sujith.`<br>
 
-What if I mistakenly delete a file?<br>
-git reset -- <filename> <br>
-git checkout -- <filename> <br>
+`What if I mistakenly delete a file?<br>
+`git reset -- <filename> <br>
+`git checkout -- <filename> <br>
 
 BTW, don't do that! <br>
 If you modified code already on github, don't do the git add part. Just git commit. <br><br>
