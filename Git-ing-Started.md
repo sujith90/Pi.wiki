@@ -8,7 +8,7 @@
     `#Boom`<br>
     `#Checked in! If you gave your git account name to Sujith.`<br>
 
-What if I mistakenly delete a file?
+What if I mistakenly delete a file?<br>
 git reset -- <filename> <br>
 git checkout -- <filename> <br>
 
